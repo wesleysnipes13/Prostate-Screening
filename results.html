@@ -98,8 +98,8 @@
           </div>
         </div>
         <div class="form-group">
-          <label class="form-label">Do you have a strong family history of prostate cancer?</label>
-          <p style="font-size:0.825rem;color:var(--text-light);margin-bottom:0.5rem;">(First-degree relative diagnosed before age 60, or ≥2 relatives on same side)</p>
+          <label class="form-label">Do you have a family history of prostate cancer?</label>
+          <p style="font-size:0.825rem;color:var(--text-light);margin-bottom:0.5rem;">(Father, brother, or son diagnosed with prostate cancer at any age)</p>
           <div class="checkbox-group">
             <label class="checkbox-item"><input type="radio" name="r-fhx" value="yes" /><span>Yes</span></label>
             <label class="checkbox-item"><input type="radio" name="r-fhx" value="no" checked /><span>No</span></label>
@@ -167,7 +167,7 @@
             <label class="checkbox-item"><input type="radio" name="r-5ar" value="yes" /><span>Yes — I take finasteride or dutasteride</span></label>
             <label class="checkbox-item"><input type="radio" name="r-5ar" value="no" checked /><span>No</span></label>
           </div>
-          <span class="form-hint">These medications suppress PSA by approximately 50%. If you are on them, your "normal" PSA result may mask a true elevation. Your physician should interpret your PSA in this context.</span>
+          <span class="form-hint">These medications suppress PSA by approximately 50%. If you are on them, your "normal" PSA result may mask a true elevation. The ACS guideline recommends doubling the measured PSA before comparing it with the threshold; this calculator does this for you. Your physician should interpret your PSA in this context.</span>
         </div>
         <div class="flex" style="gap:0.75rem;justify-content:space-between;flex-wrap:wrap;margin-top:1rem;">
           <button class="btn btn-outline" onclick="goToStep(1)">← Back</button>
@@ -189,27 +189,23 @@
           <p>If any of these factors were present near the time of your PSA test, the result may not accurately reflect your true baseline. A repeat test after the confound has resolved is recommended before proceeding to further evaluation.</p>
         </div>
         <div class="form-group">
-          <label class="form-label">In the 48 hours before your PSA test, did you experience or participate in any of the following?</label>
+          <label class="form-label">Around the time of your PSA test, did any of the following apply to you?</label>
           <div class="checkbox-group">
             <label class="checkbox-item">
               <input type="checkbox" name="confound" value="uti" id="cf-uti" />
-              <span>Active urinary tract infection (UTI), prostatitis, or recent urinary procedure (catheterization, cystoscopy)</span>
+              <span>Active urinary tract infection (UTI), prostatitis, recent urinary procedure (catheterization, cystoscopy), or an episode of urinary retention (unable to urinate) in the past 2 weeks</span>
             </label>
             <label class="checkbox-item">
               <input type="checkbox" name="confound" value="cycling" id="cf-cycling" />
-              <span>Vigorous cycling or significant perineal (groin/saddle area) trauma</span>
+              <span>Long-distance bicycling or significant perineal (groin/saddle area) trauma</span>
             </label>
             <label class="checkbox-item">
               <input type="checkbox" name="confound" value="sex" id="cf-sex" />
-              <span>Sexual activity or ejaculation within 24–48 hours before the test</span>
+              <span>Sexual activity or ejaculation within 48 hours before the test</span>
             </label>
             <label class="checkbox-item">
               <input type="checkbox" name="confound" value="biopsy" id="cf-biopsy" />
-              <span>Recent prostate biopsy (within the past 4–6 weeks)</span>
-            </label>
-            <label class="checkbox-item">
-              <input type="checkbox" name="confound" value="dre" id="cf-dre" />
-              <span>Digital rectal exam (DRE) performed at the same visit before the PSA blood draw</span>
+              <span>Recent prostate biopsy (within the past 6 weeks)</span>
             </label>
             <label class="checkbox-item">
               <input type="checkbox" name="confound" value="none" id="cf-none" />
@@ -279,7 +275,7 @@
     <section class="section">
       <div class="card" style="border-left:3px solid var(--accent);">
         <h3 style="margin-bottom:0.75rem;">Validated External Risk Calculators</h3>
-        <p>These physician-facing risk calculators are endorsed as supplementary tools. Your doctor may use them to further refine your risk estimate:</p>
+        <p>These physician-facing risk calculators are available as supplementary tools. Your doctor may use them to further refine your risk estimate. Note: the ACS 2026 guideline considers existing risk calculators less useful than MRI or validated biomarker tests.</p>
         <div class="grid-2 mt-2" style="gap:0.75rem;">
           <a href="https://riskcalc.org/PCPTRC/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="justify-content:center;">PCPTRC 2.0 Calculator ↗</a>
           <a href="https://www.prostatecancer-riskcalculator.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="justify-content:center;">ERSPC Risk Calculator 4 ↗</a>
@@ -292,7 +288,7 @@
       <div class="section-title">
         <span class="tag">Next Steps Your Doctor May Order</span>
         <h2>Advanced Biomarker Tests</h2>
-        <p>If your PSA is elevated (especially in the 2.5–10 ng/mL range), your urologist may order one of the following additional tests before recommending a biopsy. These tests help differentiate between benign enlargement and cancer. They are <strong>not available for self-interpretation</strong> — they require a lab or physician order.</p>
+        <p>If an abnormal PSA is confirmed on a repeat test, your doctor may order an MRI and/or one of the following validated biomarker tests before recommending a biopsy. These tests help differentiate between benign enlargement and cancer. They are <strong>not available for self-interpretation</strong> — they require a lab or physician order.</p>
       </div>
 
       <div class="grid-2">
@@ -321,7 +317,7 @@
             <div><h4>ExoDx Prostate / IntelliScore</h4><span style="font-size:0.75rem;color:var(--text-light);">Urine Test</span></div>
           </div>
           <p>Urine-based RNA test measuring PCA3 and ERG gene expression. Validated for PSA 2–10 ng/mL when considering initial biopsy.</p>
-          <p><strong>Score &lt;15.6:</strong> Low risk; biopsy may safely be deferred after shared discussion with your physician.</p>
+          <p><strong>Score &lt;15.6:</strong> Low risk; biopsy may safely be deferred after an informed discussion with your physician.</p>
         </div>
 
         <div class="card">
@@ -334,7 +330,7 @@
 
       <div class="alert alert-info mt-2">
         <div class="alert-title">Which Test Is Best?</div>
-        <p>PHI and 4Kscore perform comparably in validation studies. Neither is clearly superior to the other. Your urologist will select the most appropriate test based on your clinical scenario, availability, and insurance coverage.</p>
+        <p>The ACS 2026 guideline reviewed 4Kscore, PHI, Stockholm3, isoPSA, ExoDx, and MyProstateScore 2.0. These tests generally have negative predictive values above 90% and can help avoid 35–40% of biopsies. No single biomarker is preferred. Your urologist will select the most appropriate test based on your clinical scenario, availability, and insurance coverage.</p>
       </div>
     </section>
 
@@ -343,7 +339,7 @@
       <div class="section-title">
         <span class="tag">Advanced Imaging</span>
         <h2>Multiparametric MRI (mpMRI) &amp; PI-RADS Scoring</h2>
-        <p>If your PSA remains elevated after confound exclusion and secondary biomarker evaluation, an MRI of the prostate is typically the next step — usually before biopsy.</p>
+        <p>If your PSA remains elevated on a repeat test, an MRI of the prostate and/or a validated biomarker test is typically the next step — usually before biopsy.</p>
       </div>
       <div class="table-wrap card" style="padding:0;overflow-x:auto;overflow-y:hidden;">
         <table>
@@ -360,7 +356,7 @@
       </div>
       <div class="alert alert-warning mt-2">
         <div class="alert-title">A "Negative" MRI Is Not a Perfect Guarantee</div>
-        <p>A PI-RADS 1–2 result does not fully exclude cancer. In approximately 1 in 10 patients with a negative MRI, clinically significant cancer may still be detected on biopsy. If you have additional risk factors (elevated PSA density, abnormal DRE, strong family history), your physician may still recommend a systematic biopsy.</p>
+        <p>A PI-RADS 1–2 result does not fully exclude cancer. About 9% of clinically significant cancers (Grade Group 2 or higher) do not show up on MRI, and a false-negative MRI is more common in Black men. If you have additional risk factors (elevated PSA density, abnormal DRE, strong family history), your physician may still recommend a systematic biopsy.</p>
       </div>
     </section>
 
@@ -390,7 +386,7 @@
     <a href="index.html">Home</a> &bull; <a href="screening.html">Who Should Be Screened</a> &bull;
     <a href="results.html">PSA Results</a> &bull; <a href="education.html">Education</a> &bull; <a href="data.html">Data &amp; References</a>
   </p>
-  <p style="margin-top:0.75rem;font-size:0.75rem;">Recommendations reflect American Urological Association Society of Urologic Oncology 2026 guidelines for early detection of prostate cancer.</p>
+  <p style="margin-top:0.75rem;font-size:0.75rem;">Recommendations reflect the American Cancer Society 2026 guideline for the early detection of prostate cancer.</p>
 </footer>
 
 <script src="js/nav.js"></script>
@@ -488,21 +484,22 @@ function calculateResults() {
     vol:vol, freePSA:freePSA, on5AR:on5AR, confounds:confounds, hasConfound:hasConfound };
 
   // ---- Risk Tier ----
-  // isHighRisk = any elevated-risk factor (drives thresholds and score).
-  // riskTier matches the three tiers on the "Who Should Be Screened" page.
+  // American Cancer Society 2026: average risk or high risk.
   var isHighRisk = isBlack || hasFHx || hasMut;
-  var riskTier = (hasFHx || hasMut) ? 'high' : isBlack ? 'intermediate' : 'standard';
+  var riskTier = isHighRisk ? 'high' : 'standard';
   calcData.isHighRisk = isHighRisk;
   calcData.riskTier = riskTier;
 
-  // ---- Age-adjusted thresholds ----
-  var thresholds = { '40-49': 2.5, '50-59': 3.5, '60-69': 4.5, '70-79': 6.5, '80+': 6.5 };
-  var ageGroup = age < 50 ? '40-49' : age < 60 ? '50-59' : age < 70 ? '60-69' : age < 80 ? '70-79' : '80+';
-  var threshold = thresholds[ageGroup];
-  // High risk uses slightly lower thresholds
-  if (isHighRisk && age < 50) threshold = 2.0;
+  // ---- ACS thresholds ----
+  // Abnormal PSA: >=3.0 ng/mL at age 69 and younger; >=6.5 ng/mL at ages 70-74.
+  // Men on a 5-alpha reductase inhibitor: double the measured PSA.
+  var psaAdj = on5AR ? psa * 2 : psa;
+  var psaPrevAdj = on5AR ? psaPrev * 2 : psaPrev;
+  var ageGroup = age < 70 ? '69 and younger' : age < 75 ? '70–74' : '75+';
+  var threshold = age < 70 ? 3.0 : 6.5;
   calcData.threshold = threshold;
   calcData.ageGroup = ageGroup;
+  calcData.psaAdj = psaAdj;
 
   // ---- Secondary biomarkers ----
   var psad = NaN, freePSARatio = NaN, psav = NaN;
@@ -515,48 +512,33 @@ function calculateResults() {
   }
   calcData.psad = psad; calcData.freePSARatio = freePSARatio; calcData.psav = psav;
 
-  // ---- Risk Score (0–100) ----
-  var riskScore = 0;
+  // ---- ACS Step (drives the gauge) ----
+  // Low: PSA below the ACS threshold.
+  // Moderate: PSA at or above the threshold, not yet confirmed -> repeat PSA in 2 weeks to 3 months.
+  // High: elevated PSA confirmed on repeat testing (previous PSA also at or above the threshold),
+  //       or PSA above 50 ng/mL -> MRI and/or validated biomarker; urologist may go directly to biopsy.
+  var isElevated = psaAdj >= threshold;
+  var isConfirmed = isElevated && !hasConfound && !isNaN(psaPrev) && psaPrevAdj >= threshold;
+  var isVeryHigh = psaAdj > 50;
+  var riskLevel = !isElevated ? 'low' : (isConfirmed || isVeryHigh) ? 'high' : 'moderate';
+  var riskColor = riskLevel === 'low' ? 'green' : riskLevel === 'moderate' ? 'yellow' : 'red';
+  calcData.riskLevel = riskLevel; calcData.riskColor = riskColor;
+  calcData.isConfirmed = isConfirmed; calcData.isVeryHigh = isVeryHigh;
 
-  // Base from PSA vs threshold
-  if (psa <= threshold * 0.5) riskScore = 8;
-  else if (psa <= threshold * 0.75) riskScore = 18;
-  else if (psa <= threshold) riskScore = 30;
-  else if (psa <= threshold * 1.3) riskScore = 48;
-  else if (psa <= threshold * 2) riskScore = 65;
-  else riskScore = 82;
-
-  // PSAD adjustment
-  if (!isNaN(psad)) {
-    if (psad < 0.10) riskScore = Math.max(riskScore - 12, 5);
-    else if (psad >= 0.10 && psad < 0.15) riskScore += 5;
-    else if (psad >= 0.15) riskScore = Math.min(riskScore + 18, 92);
-  }
-
-  // %fPSA adjustment (only validated for PSA 4–10)
-  if (!isNaN(freePSARatio) && psa >= 4 && psa <= 10) {
-    if (freePSARatio > 25) riskScore = Math.max(riskScore - 15, 5);
-    else if (freePSARatio >= 15) riskScore -= 5;
-    else if (freePSARatio < 15 && freePSARatio >= 10) riskScore = Math.min(riskScore + 12, 90);
-    else if (freePSARatio < 10) riskScore = Math.min(riskScore + 22, 92);
-  }
-
-  // High risk adjustment
-  if (isHighRisk) riskScore = Math.min(riskScore + 8, 92);
-  // Previous negative biopsy — slightly lowers immediate urgency but still elevated
-  if (biopsy === 'negative') riskScore = Math.max(riskScore - 5, 5);
-
-  // Clamp
-  riskScore = Math.min(Math.max(Math.round(riskScore), 5), 95);
+  // Needle position within each band (0-100 scale)
+  var ratio = psaAdj / threshold;
+  var riskScore;
+  if (riskLevel === 'low') riskScore = 5 + ratio * 28;
+  else if (riskLevel === 'moderate') riskScore = 34 + (ratio - 1) * 32;
+  else riskScore = 67 + (ratio - 1) * 14;
+  var lo = riskLevel === 'low' ? 5 : riskLevel === 'moderate' ? 34 : 67;
+  var hi = riskLevel === 'low' ? 33 : riskLevel === 'moderate' ? 66 : 95;
+  riskScore = Math.round(Math.min(Math.max(riskScore, lo), hi));
   calcData.riskScore = riskScore;
 
-  // ---- Risk Level ----
-  var riskLevel = riskScore < 34 ? 'low' : riskScore < 67 ? 'moderate' : 'high';
-  var riskColor = riskScore < 34 ? 'green' : riskScore < 67 ? 'yellow' : 'red';
-  calcData.riskLevel = riskLevel; calcData.riskColor = riskColor;
-
-  // ---- Stopping Rule ----
-  var isStopping = (age >= 75 && psa < 3.0) || age >= 80;
+  // ---- Stopping Rule (ACS) ----
+  // Not recommended at 75+; at 70-74 screening may stop after any PSA below 3.0 ng/mL.
+  var isStopping = age >= 75 || (age >= 70 && psaAdj < 3.0);
 
   // ---- Show Results ----
   document.getElementById('form-section').classList.add('hidden');
@@ -597,9 +579,9 @@ function animateGauge(score, level, color) {
 
   var levelTexts = { low: 'LOW RISK', moderate: 'MODERATE RISK', high: 'HIGH RISK' };
   var subTexts = {
-    low: 'PSA within or near expected range for your age',
-    moderate: 'PSA warrants repeat test and physician discussion',
-    high: 'PSA warrants prompt urological evaluation'
+    low: 'PSA below the ACS threshold for your age',
+    moderate: 'Repeat PSA recommended in 2 weeks to 3 months',
+    high: 'MRI and/or validated biomarker test recommended'
   };
   var el = document.getElementById('gauge-level-text');
   el.textContent = levelTexts[level];
@@ -620,19 +602,23 @@ function buildResultsDetail(score, level, color, highRisk, threshold, ageGroup, 
   // 5AR warning
   if (on5AR) {
     html += '<div class="alert alert-danger"><div class="alert-title">Important: You Are Taking a 5-Alpha Reductase Inhibitor</div>';
-    html += '<p>Finasteride (Proscar) and dutasteride (Avodart) suppress PSA by approximately 50%. This means your reported PSA value may be masking a true elevation. Your physician must interpret your PSA result in the context of this medication. A PSA that appears "normal" may require adjustment.</p></div>';
+    html += '<p>Finasteride (Proscar) and dutasteride (Avodart) suppress PSA by approximately 50%. This means your reported PSA value may be masking a true elevation. Your physician must interpret your PSA result in the context of this medication. Following the ACS guideline, this calculator doubled your measured PSA (' + d.psa.toFixed(2) + ' ng/mL) to ' + d.psaAdj.toFixed(2) + ' ng/mL before comparing it with the threshold.</p></div>';
   }
 
   // Stopping rule
   if (isStopping) {
     html += '<div class="alert alert-info"><div class="alert-title">Age-Based Screening Consideration</div>';
-    html += '<p>Based on your age (' + d.age + ') and PSA level (' + d.psa.toFixed(2) + ' ng/mL), you may be in the category where continued routine screening offers limited additional benefit. Discuss with your physician whether continued PSA testing is appropriate for your individual situation.</p></div>';
+    if (d.age >= 75) {
+      html += '<p>The American Cancer Society does not recommend PSA screening at age 75 and older, or at any age with a life expectancy of less than 10 years. Some healthy men aged 75–79 with a rising PSA between 3.0 and 6.5 ng/mL may choose to continue screening after talking with their doctor. Screening should not continue past age 80.</p></div>';
+    } else {
+      html += '<p>Based on your age (' + d.age + ') and PSA level (' + d.psaAdj.toFixed(2) + ' ng/mL), screening may stop: at ages 70–74, the American Cancer Society says screening may be discontinued after any PSA below 3.0 ng/mL. Discuss with your physician whether continued PSA testing is appropriate for your individual situation.</p></div>';
+    }
   }
 
   // Prior negative biopsy — screening should continue
   if (d.biopsy === 'negative') {
     html += '<div class="alert alert-info"><div class="alert-title">Prior Negative Biopsy — Continue Routine Screening</div>';
-    html += '<p>A negative biopsy does not mean screening should stop. Per AUA/SUO guidelines, clinicians should not discontinue prostate cancer screening based solely on a negative biopsy result — continue routine PSA testing on your normal interval, or sooner if your risk factors or life expectancy warrant it.</p></div>';
+    html += '<p>A negative biopsy does not mean screening should stop. Clinicians should not discontinue prostate cancer screening based solely on a negative biopsy result — continue routine PSA testing on your normal interval, or sooner if your risk factors or life expectancy warrant it.</p></div>';
   }
 
   // Primary results card
@@ -641,23 +627,23 @@ function buildResultsDetail(score, level, color, highRisk, threshold, ageGroup, 
   html += '<div class="card" style="border-left:4px solid var(--' + (color === 'yellow' ? 'yellow' : color === 'red' ? 'red' : 'green') + ');">';
   html += '<div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;color:var(--text-light);margin-bottom:0.4rem;">Your PSA</div>';
   html += '<div style="font-size:2rem;font-weight:800;color:var(--primary);">' + d.psa.toFixed(2) + ' <span style="font-size:1rem;font-weight:500;color:var(--text-light);">ng/mL</span></div>';
-  html += '<div style="font-size:0.85rem;color:var(--text-light);margin-top:0.25rem;">Age ' + d.age + ' &bull; Group: ' + ageGroup + '</div>';
+  html += '<div style="font-size:0.85rem;color:var(--text-light);margin-top:0.25rem;">Age ' + d.age + ' &bull; Group: ' + ageGroup + (d.on5AR ? ' &bull; Doubled for 5-ARI: ' + d.psaAdj.toFixed(2) + ' ng/mL' : '') + '</div>';
   html += '</div>';
 
   html += '<div class="card" style="border-left:4px solid var(--secondary);">';
-  html += '<div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;color:var(--text-light);margin-bottom:0.4rem;">Age-Adjusted Threshold</div>';
+  html += '<div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;color:var(--text-light);margin-bottom:0.4rem;">ACS Threshold for Your Age</div>';
   html += '<div style="font-size:2rem;font-weight:800;color:var(--primary);">' + threshold.toFixed(1) + ' <span style="font-size:1rem;font-weight:500;color:var(--text-light);">ng/mL</span></div>';
   html += '<div style="font-size:0.85rem;margin-top:0.25rem;">';
-  if (d.psa <= threshold) {
-    html += '<span class="risk-chip green">✓ Within Range</span>';
+  if (d.psaAdj < threshold) {
+    html += '<span class="risk-chip green">✓ Below Threshold</span>';
   } else {
-    html += '<span class="risk-chip red">↑ Above Threshold</span>';
+    html += '<span class="risk-chip red">↑ At or Above Threshold</span>';
   }
   html += '</div></div>';
 
-  var tierColors = { high: 'var(--red)', intermediate: '#a04a0a', standard: 'var(--green)' };
-  var tierLabels = { high: 'HIGH RISK', intermediate: 'INTERMEDIATE RISK', standard: 'STANDARD RISK' };
-  var tierNotes = { high: 'Based on family history or genetics', intermediate: 'Based on Black ancestry', standard: 'No high-risk factors identified' };
+  var tierColors = { high: 'var(--red)', standard: 'var(--green)' };
+  var tierLabels = { high: 'HIGH RISK', standard: 'AVERAGE RISK' };
+  var tierNotes = { high: 'Based on Black ancestry, family history, or genetics' + (d.hasMut ? '. Discuss with your doctor and consider genetic counseling.' : ''), standard: 'No high-risk factors identified' };
   html += '<div class="card" style="border-left:4px solid ' + tierColors[d.riskTier] + ';">';
   html += '<div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;color:var(--text-light);margin-bottom:0.4rem;">Risk Category</div>';
   html += '<div style="font-size:1.4rem;font-weight:800;color:' + tierColors[d.riskTier] + ';">' + tierLabels[d.riskTier] + '</div>';
@@ -704,15 +690,15 @@ function buildResultsDetail(score, level, color, highRisk, threshold, ageGroup, 
     html += '<div style="font-size:2rem;font-weight:800;color:var(--primary);">' + (psav >= 0 ? '+' : '') + psav.toFixed(2) + '<span style="font-size:1rem;color:var(--text-light);"> ng/mL/yr</span></div>';
     html += '<span class="risk-chip ' + (Math.abs(psav) >= 0.27 ? 'yellow' : 'green') + '">' + (Math.abs(psav) >= 0.27 ? 'Notable velocity — share with doctor' : 'Stable') + '</span>';
     html += '</div>';
-    html += '<div class="alert alert-info mt-2" style="margin-bottom:0;"><p><strong>Important (AUA/SUO 2026 Guideline):</strong> PSA velocity should <em>not</em> be used as a standalone trigger for biopsy or further workup. It is provided here as contextual information for your physician only.</p></div>';
+    html += '<div class="alert alert-info mt-2" style="margin-bottom:0;"><p><strong>Important:</strong> PSA velocity should <em>not</em> be used as a standalone trigger for biopsy or further workup. It is provided here as contextual information for your physician only.</p></div>';
     html += '</div>';
   }
 
   // SDM Language + Conversation Starters
   var sdmMessages = {
-    low: 'Your PSA is within or near the expected range for your age. Continue routine screening as recommended by your physician.',
-    moderate: 'Your PSA warrants a repeat test and a conversation with your doctor. This does not mean you have cancer — many men with elevated PSA have benign conditions.',
-    high: 'Your results indicate factors your physician should evaluate promptly. Please bring this report to your next appointment.'
+    low: 'Your PSA is below the American Cancer Society threshold for your age. ' + (isStopping ? 'See the age-based screening note above and discuss with your physician whether to continue PSA testing.' : 'Continue routine screening as recommended by your physician.'),
+    moderate: 'Your PSA warrants a repeat test, preferably 2 weeks to 3 months after the first, and a conversation with your doctor. This does not mean you have cancer — many men with elevated PSA have benign conditions.',
+    high: (d.isVeryHigh && !d.isConfirmed ? 'Your PSA is above 50 ng/mL. Your urologist may recommend proceeding directly to biopsy. ' : 'Your elevated PSA has been confirmed on a repeat test. The ACS guideline recommends further evaluation with an MRI and/or a validated biomarker test to guide a biopsy decision. ') + 'Your results indicate factors your physician should evaluate promptly. Please bring this report to your next appointment.'
   };
 
   html += '<div class="card" style="border-left:4px solid var(--primary);margin-bottom:1.25rem;">';
@@ -727,12 +713,12 @@ function buildResultsDetail(score, level, color, highRisk, threshold, ageGroup, 
     html += '<li style="margin-bottom:0.4rem;">"How often should I repeat this test?"</li>';
     html += '<li>"Are there any symptoms or changes I should watch for before my next test?"</li>';
   } else if (level === 'moderate') {
-    html += '<li style="margin-bottom:0.4rem;">"My PSA is ' + d.psa.toFixed(2) + ' ng/mL — above the age-adjusted threshold. What would you recommend as the next step?"</li>';
+    html += '<li style="margin-bottom:0.4rem;">"My PSA is ' + d.psa.toFixed(2) + ' ng/mL — at or above the ACS threshold for my age. What would you recommend as the next step?"</li>';
     html += '<li style="margin-bottom:0.4rem;">"Should I have a repeat PSA test first to confirm this result?"</li>';
-    html += '<li style="margin-bottom:0.4rem;">"Would a PHI, 4Kscore, or other secondary test be appropriate before considering a biopsy?"</li>';
+    html += '<li style="margin-bottom:0.4rem;">"Would an MRI or a validated biomarker test (such as PHI or 4Kscore) be appropriate before considering a biopsy?"</li>';
     html += '<li>"Would a prostate MRI be useful in my situation?"</li>';
   } else {
-    html += '<li style="margin-bottom:0.4rem;">"My PSA is significantly elevated. What is the most appropriate next step — repeat PSA, secondary biomarker, or MRI?"</li>';
+    html += '<li style="margin-bottom:0.4rem;">' + (d.isConfirmed ? '"My elevated PSA has been confirmed. What is the most appropriate next step — MRI, a validated biomarker test, or both?"' : '"My PSA is above 50 ng/mL. Should I repeat the test, or proceed directly to biopsy?"') + '</li>';
     html += '<li style="margin-bottom:0.4rem;">"What is the probability that this PSA level reflects cancer versus a benign condition?"</li>';
     html += '<li style="margin-bottom:0.4rem;">"If a biopsy is recommended, would it be an MRI-guided fusion biopsy or a systematic biopsy?"</li>';
     html += '<li>"If cancer were found, what treatment options would we discuss?"</li>';
@@ -827,23 +813,23 @@ function downloadPhysicianBrief() {
 
   // Patient Profile
   heading('PATIENT PROFILE');
-  var tierLabels = { high: 'HIGH RISK', intermediate: 'INTERMEDIATE RISK', standard: 'STANDARD RISK' };
+  var tierLabels = { high: 'HIGH RISK', standard: 'AVERAGE RISK' };
   line('Age: ' + d.age + ' years        Risk Category: ' + tierLabels[d.riskTier]);
   var riskFactors = [];
   if (d.isBlack) riskFactors.push('Black ancestry');
-  if (d.hasFHx) riskFactors.push('Strong family history of prostate cancer');
-  if (d.hasMut) riskFactors.push('High-risk germline mutation');
+  if (d.hasFHx) riskFactors.push('Family history of prostate cancer (father, brother, or son)');
+  if (d.hasMut) riskFactors.push('High-risk germline mutation (discuss genetic counseling)');
   line('Risk Factors: ' + (riskFactors.length > 0 ? riskFactors.join(', ') : 'None identified'));
   line('Prior Biopsy: ' + (d.biopsy === 'no' ? 'No prior biopsy' : d.biopsy === 'negative' ? 'Prior biopsy, negative' : 'Prior biopsy, cancer detected'));
   if (d.on5AR) {
-    line('NOTE: Patient is taking a 5-alpha reductase inhibitor (finasteride or dutasteride). PSA may be suppressed by about 50%.', { bold: true, color: [180,0,0] });
+    line('NOTE: Patient is taking a 5-alpha reductase inhibitor (finasteride or dutasteride). PSA may be suppressed by about 50%. Per ACS 2026, measured PSA was doubled to ' + d.psaAdj.toFixed(2) + ' ng/mL for comparison with the threshold.', { bold: true, color: [180,0,0] });
   }
 
   // PSA Data
   heading('PSA DATA');
   line('Current PSA: ' + d.psa.toFixed(2) + ' ng/mL' + (d.psaDate ? '  (Date: ' + d.psaDate + ')' : ''));
-  line('Age-Adjusted Threshold: ' + d.threshold.toFixed(1) + ' ng/mL  (Age group: ' + d.ageGroup + ')');
-  line('PSA vs. Threshold: ' + (d.psa <= d.threshold ? 'Within range' : 'Elevated, ' + ((d.psa / d.threshold * 100 - 100).toFixed(0)) + '% above threshold'));
+  line('ACS 2026 Threshold: ' + d.threshold.toFixed(1) + ' ng/mL  (Age group: ' + d.ageGroup + ')');
+  line('PSA vs. Threshold: ' + (d.psaAdj < d.threshold ? 'Below threshold' : 'At or above threshold' + (d.isConfirmed ? ', confirmed on repeat testing' : ', not yet confirmed on repeat testing')) + (d.on5AR ? ' (using doubled PSA ' + d.psaAdj.toFixed(2) + ' ng/mL)' : ''));
   if (!isNaN(d.psaPrev)) {
     line('Previous PSA: ' + d.psaPrev.toFixed(2) + ' ng/mL' + (d.psaPrevDate ? '  (Date: ' + d.psaPrevDate + ')' : ''));
   }
@@ -867,7 +853,7 @@ function downloadPhysicianBrief() {
 
   // Confound Flags
   heading('CONFOUND FLAGS');
-  var confoundNames = { uti:'UTI/prostatitis/urinary procedure', cycling:'Vigorous cycling/perineal trauma', sex:'Sexual activity within 24-48 hours', biopsy:'Recent prostate biopsy', dre:'DRE performed before PSA draw' };
+  var confoundNames = { uti:'UTI/prostatitis/urinary procedure/urinary retention', cycling:'Long-distance bicycling/perineal trauma', sex:'Sexual activity within 48 hours', biopsy:'Prostate biopsy within 6 weeks' };
   if (d.hasConfound) {
     line('Confound(s) present. Repeat PSA recommended after resolution:', { bold: true, color: [180,0,0] });
     d.confounds.filter(function(c){return c!=='none';}).forEach(function(c){
@@ -879,7 +865,7 @@ function downloadPhysicianBrief() {
 
   // Risk Assessment
   heading('COMPOSITE RISK ASSESSMENT');
-  var levelMap = {low:'LOW (within or near age-adjusted range)', moderate:'MODERATE (elevated; warrants repeat test and physician discussion)', high:'HIGH (significantly elevated; warrants prompt urological evaluation)'};
+  var levelMap = {low:'LOW (below ACS threshold for age)', moderate:'MODERATE (at or above threshold; repeat PSA in 2 weeks to 3 months)', high:'HIGH (elevated PSA confirmed or above 50 ng/mL; MRI and/or validated biomarker recommended)'};
   line('Composite Risk Level: ' + levelMap[d.riskLevel]);
 
   // Suggested next steps
@@ -887,21 +873,21 @@ function downloadPhysicianBrief() {
   var points = [];
   if (d.hasConfound) points.push('Repeat PSA after confound resolution before further evaluation.');
   if (d.on5AR) points.push('Interpret PSA in context of 5-alpha reductase inhibitor use (PSA may be about 50% suppressed).');
-  if (d.biopsy === 'negative') points.push('Prior negative biopsy: per AUA/SUO guidelines, do not discontinue screening based solely on this result; continue routine PSA testing.');
+  if (d.biopsy === 'negative') points.push('Prior negative biopsy: do not discontinue screening based solely on this result; continue routine PSA testing.');
   if (d.riskLevel === 'low') {
-    points.push('PSA is within expected range. Continue routine scheduled screening.');
+    points.push(d.age >= 75 ? 'PSA is below the ACS threshold. ACS 2026 does not recommend routine screening at age 75 and older.' : d.age >= 70 && d.psaAdj < 3.0 ? 'PSA is below 3.0 ng/mL. At ages 70-74, ACS 2026 says screening may be discontinued.' : 'PSA is below the ACS threshold. Continue routine scheduled screening.');
     points.push('Confirm next recommended PSA interval with physician.');
   } else if (d.riskLevel === 'moderate') {
-    points.push('Consider repeat PSA in 1-3 months to confirm elevation is persistent.');
-    points.push('If confirmed elevated, discuss secondary biomarker testing (PHI, 4Kscore, or urine biomarker).');
-    points.push('Consider DRE if PSA is 2.0 ng/mL or higher (if not already performed).');
+    points.push('Repeat PSA, preferably 2 weeks to 3 months after the initial test, to confirm elevation is persistent.');
+    points.push('If confirmed elevated, discuss MRI and/or a validated biomarker test (e.g., PHI, 4Kscore, or urine biomarker) to guide biopsy decisions.');
   } else {
-    points.push('If not yet done, confirm elevation with repeat PSA (unless already confirmed by prior test).');
-    points.push('Referral to urology for shared decision-making regarding secondary biomarkers, mpMRI, and/or biopsy.');
+    if (d.isVeryHigh) points.push('PSA above 50 ng/mL: urologist may recommend proceeding directly to biopsy.');
+    if (!d.isConfirmed) points.push('If not yet done, confirm elevation with repeat PSA.');
+    points.push('Further evaluation with MRI and/or a validated biomarker test to guide biopsy decision; informed decision making regarding biopsy.');
     if (!isNaN(d.psad) && d.psad > 0.15) points.push('Elevated PSAD (' + d.psad.toFixed(3) + ', above 0.15) supports further evaluation.');
     if (!isNaN(d.freePSARatio) && d.freePSARatio < 15 && d.psa >= 4 && d.psa <= 10) points.push('Low %fPSA (' + d.freePSARatio.toFixed(1) + '%) increases clinical concern in the 4-10 ng/mL range.');
   }
-  points.push('External validated risk calculators: PCPTRC 2.0 (riskcalc.org/PCPTRC) | ERSPC Risk Calculator 4 (prostatecancer-riskcalculator.com)');
+  points.push('External risk calculators: PCPTRC 2.0 (riskcalc.org/PCPTRC) | ERSPC Risk Calculator 4 (prostatecancer-riskcalculator.com). ACS 2026 considers these less useful than MRI or validated biomarkers.');
   points.forEach(function(pt) { line('- ' + pt, { indent: 3 }); });
 
   // Footer on every page
