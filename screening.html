@@ -71,12 +71,12 @@
 
         <!-- Ancestry -->
         <div class="form-group">
-          <label class="form-label">Do you identify as Black or of African descent?</label>
+          <label class="form-label">Do you identify as Black or African American?</label>
           <p style="font-size:0.825rem;color:var(--text-light);margin-bottom:0.5rem;">Men of Black ancestry have a statistically higher risk of prostate cancer and are more likely to develop aggressive disease at a younger age. This information helps determine the appropriate screening timeline for you.</p>
           <div class="checkbox-group">
             <label class="checkbox-item">
               <input type="radio" name="black-ancestry" value="yes" />
-              <span>Yes, I identify as Black or of African descent</span>
+              <span>Yes, I identify as Black or African American</span>
             </label>
             <label class="checkbox-item">
               <input type="radio" name="black-ancestry" value="no" />
@@ -95,15 +95,15 @@
           <div class="checkbox-group">
             <label class="checkbox-item">
               <input type="radio" name="family-hx" value="strong" id="fhx-strong" />
-              <span><strong>Yes — strong family history:</strong> One or more first-degree relatives (father, brother, or son) diagnosed with prostate cancer before age 60, OR two or more relatives on the same side of the family diagnosed at any age</span>
+              <span><strong>Yes — strong family history:</strong> A first-degree relative (father, brother, or son) diagnosed with prostate cancer before age 65, OR two or more first-degree relatives diagnosed at any age</span>
             </label>
             <label class="checkbox-item">
-              <input type="radio" name="family-hx" value="limited" />
-              <span><strong>Yes — limited family history:</strong> A relative was diagnosed but it does not meet the above criteria</span>
+              <input type="radio" name="family-hx" value="single" />
+              <span><strong>Yes — one first-degree relative diagnosed at 65 or older:</strong> Your father, brother, or son was diagnosed with prostate cancer at age 65 or older</span>
             </label>
             <label class="checkbox-item">
               <input type="radio" name="family-hx" value="no" />
-              <span><strong>No</strong> — no known family history of prostate cancer</span>
+              <span><strong>No</strong> — no father, brother, or son with prostate cancer, or only more distant relatives (such as grandfathers, uncles, or cousins)</span>
             </label>
             <label class="checkbox-item">
               <input type="radio" name="family-hx" value="unknown" />
@@ -138,7 +138,7 @@
 
           <!-- Known Gene Mutations (Yes/No) -->
           <div>
-            <label class="form-label" style="font-size:0.875rem;">Have you or any close family member been found to carry any of the following high-risk gene mutations: BRCA, ATM, CHEK2, HOXB13, NBS1, or Lynch Syndrome?</label>
+            <label class="form-label" style="font-size:0.875rem;">Have you or any close family member been found to carry any of the following high-risk gene mutations: BRCA, ATM, CHEK2, HOXB13, NBS1, or Lynch Syndrome? If yes, discuss with your doctor and consider genetic counseling.</label>
             <div class="checkbox-group" style="margin-top:0.4rem;">
               <label class="checkbox-item">
                 <input type="radio" name="mutation-yn" value="yes" id="mut-yes" />
@@ -174,7 +174,7 @@
     <div class="section-title">
       <span class="tag">Part 2 of 2</span>
       <h2>Is Screening Right for Me?</h2>
-      <p>PSA screening is a personal decision. Even for men who are candidates based on age and risk, your values and preferences matter. This short quiz helps you reflect on what screening would mean for you.</p>
+      <p>PSA screening is a personal decision, but it is recommended for men ages 50–69 at average risk and for higher-risk men starting at age 45. Even for men who are candidates based on age and risk, your values and preferences matter. This short quiz helps you reflect on what screening would mean for you.</p>
     </div>
 
     <div class="quiz-card">
@@ -223,7 +223,7 @@
     <div class="section-title">
       <span class="tag">Reference Guide</span>
       <h2>Recommended Screening Start Age &amp; Frequency</h2>
-      <p>Based on AUA/SUO Guidelines</p>
+      <p>Based on the <a href="https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/acs-recommendations.html" target="_blank" rel="noopener noreferrer">American Cancer Society 2026 Guideline</a></p>
     </div>
 
     <div class="table-wrap card" style="padding:0;overflow-x:auto;overflow-y:hidden;">
@@ -238,41 +238,54 @@
         </thead>
         <tbody>
           <tr>
-            <td><span class="risk-chip green">Standard Risk</span></td>
-            <td><strong>Ages 45–50</strong> (baseline PSA)</td>
-            <td>Every 2–4 years if PSA &lt;1.0 ng/mL (ages 50–69)<br/>Annually if PSA 1–3 ng/mL</td>
-            <td>No Black ancestry, no strong family history, no known high-risk gene mutations</td>
-          </tr>
-          <tr>
-            <td><span class="risk-chip orange">Intermediate Risk</span></td>
-            <td><strong>Ages 40–45</strong></td>
-            <td>Every 1–2 years</td>
-            <td>Black ancestry without other high-risk factors — screening should be strongly considered</td>
+            <td><span class="risk-chip green">Average Risk</span></td>
+            <td><strong>Age 50</strong></td>
+            <td>Every 2 years (ages 50–69)</td>
+            <td>Not Black, no father, brother, or son with prostate cancer, no known high-risk gene mutations</td>
           </tr>
           <tr>
             <td><span class="risk-chip red">High Risk</span></td>
-            <td><strong>Ages 40–45</strong></td>
-            <td>Annually</td>
-            <td>Strong family history of prostate cancer, OR known BRCA/ATM/CHEK2/HOXB13/NBS1/Lynch Syndrome mutation</td>
+            <td><strong>Age 45</strong></td>
+            <td>Every year (ages 45–69)</td>
+            <td>Black men</td>
           </tr>
           <tr>
-            <td><span class="risk-chip" style="background:#f0f0f0;color:#555;">Age 70–75+ / PSA &lt;3.0</span></td>
+            <td><span class="risk-chip red">High Risk</span></td>
+            <td><strong>Age 45</strong></td>
+            <td>Every year (ages 45–69)</td>
+            <td>Strong family history: a father, brother, or son diagnosed before age 65, OR two or more diagnosed at any age</td>
+          </tr>
+          <tr>
+            <td><span class="risk-chip red">High Risk</span></td>
+            <td><strong>Age 45</strong></td>
+            <td>Every 2 years (ages 45–69)</td>
+            <td>One father, brother, or son diagnosed at age 65 or older</td>
+          </tr>
+          <tr>
+            <td><span class="risk-chip red">High Risk</span></td>
+            <td>Discuss with your doctor</td>
+            <td>Discuss with your doctor</td>
+            <td>Known BRCA/ATM/CHEK2/HOXB13/NBS1/Lynch Syndrome mutation — discuss with your doctor and consider genetic counseling</td>
+          </tr>
+          <tr>
+            <td><span class="risk-chip" style="background:#f0f0f0;color:#555;">Age 70–74</span></td>
             <td>Individualized</td>
-            <td>Shared decision-making</td>
-            <td>Screening past age 70–75 should be individualized based on a life expectancy &gt;10 years and prior PSA trends.</td>
+            <td>Informed decision making; every 2 years if you choose to screen</td>
+            <td>Screening may stop after any PSA below 3.0 ng/mL.</td>
+          </tr>
+          <tr>
+            <td><span class="risk-chip" style="background:#f0f0f0;color:#555;">Age 75+</span></td>
+            <td>Not recommended</td>
+            <td>—</td>
+            <td>Screening is also not recommended at any age with a life expectancy of less than 10 years.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="alert alert-warning mt-2">
-      <div class="alert-title">Baseline PSA at Age 40</div>
-      <p>For men in the High Risk or Intermediate Risk category, a baseline PSA &gt;1.0 ng/mL at age 40 is a significant predictor of future life-threatening prostate cancer and warrants closer monitoring. <em>(Ref: Lilja et al., Nat Rev Cancer, 2008)</em></p>
-    </div>
-
     <ul style="margin-top:1rem;padding-left:1.25rem;font-size:0.9rem;color:var(--text-mid);">
-      <li>Screening past age 70–75 should be individualized based on a life expectancy &gt;10 years and prior PSA trends.</li>
-      <li>Men aged 60 or older with PSA &lt;1.0 ng/mL have very low risk of developing metastatic or fatal prostate cancer and may not benefit from continued routine screening.</li>
+      <li>Screening at ages 70–74 should be an individualized decision based on your overall health, values, and preferences. Screening is not recommended at age 75 and older or at any age with a life expectancy of less than 10 years.</li>
+      <li>Some healthy men aged 75–79 with a rising PSA between 3.0 and 6.5 ng/mL may choose to continue screening after talking with their doctor. Screening should not continue past age 80.</li>
     </ul>
   </section>
 
@@ -290,8 +303,8 @@
     </div>
   </section>
 
-  <!-- AUA Guideline Note -->
-  <p style="font-size:0.78rem;color:var(--text-light);margin-top:1rem;">Content reflects the American Urological Association Society of Urologic Oncology guidelines for early detection of prostate cancer, including the 2026 guideline amendment.</p>
+  <!-- ACS Guideline Note -->
+  <p style="font-size:0.78rem;color:var(--text-light);margin-top:1rem;">Content reflects the <a href="https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/acs-recommendations.html" target="_blank" rel="noopener noreferrer">American Cancer Society 2026 guideline</a> for the early detection of prostate cancer.</p>
 
 </main>
 
@@ -308,7 +321,7 @@
     <a href="education.html">Education</a> &bull;
     <a href="data.html">Data &amp; References</a>
   </p>
-  <p style="margin-top:0.75rem;font-size:0.75rem;">Recommendations reflect American Urological Association Society of Urologic Oncology 2026 guidelines for early detection of prostate cancer.</p>
+  <p style="margin-top:0.75rem;font-size:0.75rem;">Recommendations reflect the <a href="https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/acs-recommendations.html" target="_blank" rel="noopener noreferrer">American Cancer Society 2026 guideline</a> for the early detection of prostate cancer.</p>
 </footer>
 
 <script src="js/nav.js"></script>
@@ -350,56 +363,55 @@ function runStratification() {
   }
 
   var isBlack = blackAncestry.value === 'yes';
+  var ancestryUnsure = blackAncestry.value === 'unsure';
   var hasStrongFHx = familyHx.value === 'strong';
+  var hasSingleFHx = familyHx.value === 'single';
   var hasBrcaFHx = brcaHx && brcaHx.value === 'yes';
   var hasMutation = mutationYN && mutationYN.value === 'yes';
 
-  // Three-tier risk logic
-  // High: strong family history of prostate cancer OR known mutation
-  // Intermediate: Black ancestry only (no other high-risk factors)
-  // Standard: none of the above
-  var riskTier;
+  // Two-tier risk logic (American Cancer Society 2026)
+  // High: Black men, any father/brother/son with prostate cancer, OR known mutation
+  // Average: none of the above
+  var riskTier = 'standard';
   var highRiskReasons = [];
-  var intermediateReasons = [];
 
+  if (isBlack) {
+    riskTier = 'high';
+    highRiskReasons.push('Identify as Black or African American');
+  }
   if (hasStrongFHx) {
     riskTier = 'high';
-    highRiskReasons.push('Strong family history of prostate cancer (first-degree relative diagnosed before age 60, or ≥2 relatives on the same side)');
+    highRiskReasons.push('Strong family history of prostate cancer (father, brother, or son diagnosed before age 65, or two or more diagnosed at any age)');
+  }
+  if (hasSingleFHx) {
+    riskTier = 'high';
+    highRiskReasons.push('Family history of prostate cancer (one father, brother, or son diagnosed at age 65 or older)');
   }
   if (hasMutation) {
     riskTier = 'high';
-    highRiskReasons.push('Known high-risk gene mutation (BRCA, ATM, CHEK2, HOXB13, NBS1, or Lynch Syndrome)');
-  }
-  if (isBlack) {
-    if (riskTier === 'high') {
-      // Black + other factors = still High
-      highRiskReasons.push('Black or African descent ancestry');
-    } else {
-      riskTier = 'intermediate';
-      intermediateReasons.push('Black or African descent ancestry');
-    }
-  }
-  if (!riskTier) riskTier = 'standard';
-
-  if (hasBrcaFHx && riskTier !== 'high') {
-    highRiskReasons.push('Family history of breast or ovarian cancer — discuss genetic counseling with your physician');
+    highRiskReasons.push('Known high-risk gene mutation (BRCA, ATM, CHEK2, HOXB13, NBS1, or Lynch Syndrome) — discuss with your doctor and consider genetic counseling');
   }
 
   // Frequency / start age
-  // Routine screening covers ages up to 69. From age 70 the guideline calls for an individualized decision.
+  // Routine screening covers ages up to 69. Ages 70–74: individualized. Age 75+: not recommended.
   var isOlder = age >= 70;
-  var startAge = riskTier === 'standard' ? '45–50' : '40–45';
-  var frequency = isOlder
-    ? 'Individualized at age 70 and older. Decide with your doctor.'
-    : riskTier === 'high'
-    ? 'Annually'
-    : riskTier === 'intermediate'
-    ? 'Every 1–2 years'
-    : 'Every 2–4 years if PSA &lt;1.0 ng/mL (ages 50–69); annually if PSA 1–3 ng/mL';
+  var isOver75 = age >= 75;
+  var startAge = hasMutation ? 'Discuss with your doctor' : riskTier === 'high' ? '45' : '50';
+  var frequency = isOver75
+    ? 'Not recommended at age 75 and older.'
+    : isOlder
+    ? 'Individualized at ages 70–74. If you choose to screen, every 2 years. Screening may stop after any PSA below 3.0 ng/mL.'
+    : hasMutation
+    ? 'Discuss with your doctor and consider genetic counseling'
+    : (isBlack || hasStrongFHx)
+    ? 'Every year (ages 45–69)'
+    : hasSingleFHx
+    ? 'Every 2 years (ages 45–69)'
+    : 'Every 2 years (ages 50–69)';
 
   // Colors
-  var tierColor = riskTier === 'high' ? 'var(--red)' : riskTier === 'intermediate' ? '#b85b00' : 'var(--green)';
-  var tierLabel = riskTier === 'high' ? 'HIGH RISK' : riskTier === 'intermediate' ? 'INTERMEDIATE RISK' : 'STANDARD RISK';
+  var tierColor = riskTier === 'high' ? 'var(--red)' : 'var(--green)';
+  var tierLabel = riskTier === 'high' ? 'HIGH RISK' : 'AVERAGE RISK';
 
   var html = '';
 
@@ -409,16 +421,18 @@ function runStratification() {
   html += '<div style="font-size:1.75rem;font-weight:800;color:' + tierColor + ';">' + tierLabel + '</div></div>';
   html += '</div>';
 
-  if (riskTier === 'intermediate') {
-    html += '<div class="alert" style="background:#fff3e0;border-left:3px solid #b85b00;color:#7a3800;"><div class="alert-title">Intermediate Risk Identified</div><ul style="margin:0.5rem 0 0 1rem;padding:0;">';
-    intermediateReasons.forEach(function(r) { html += '<li style="margin-bottom:0.25rem;color:inherit;">' + r + '</li>'; });
-    html += '</ul><p style="margin-top:0.5rem;font-size:0.875rem;">Black men have a significantly higher risk of prostate cancer and are more likely to develop aggressive disease. Screening starting at age 40–45 is strongly recommended.</p></div>';
-  }
-
   if (riskTier === 'high' && highRiskReasons.length > 0) {
     html += '<div class="alert alert-danger"><div class="alert-title">High-Risk Factors Identified</div><ul style="margin:0.5rem 0 0 1rem;padding:0;">';
     highRiskReasons.forEach(function(r) { html += '<li style="margin-bottom:0.25rem;color:inherit;">' + r + '</li>'; });
-    html += '</ul></div>';
+    html += '</ul>';
+    if (isBlack) {
+      html += '<p style="margin-top:0.5rem;font-size:0.875rem;">Black men have a significantly higher risk of prostate cancer and are more likely to develop aggressive disease. The American Cancer Society recommends PSA screening every year starting at age 45.</p>';
+    }
+    html += '</div>';
+  }
+
+  if (ancestryUnsure) {
+    html += '<div class="alert alert-info"><div class="alert-title">About Your Ancestry Answer</div><p>If you identify as Black or African American, the American Cancer Society recommends PSA screening every year starting at age 45.</p></div>';
   }
 
   if (hasBrcaFHx && riskTier !== 'high') {
@@ -437,13 +451,17 @@ function runStratification() {
   html += '</div>';
 
   // Age context
-  var startAgeNum = parseInt(startAge.split('–')[0], 10);
-  if (age < startAgeNum) {
-    html += '<div class="alert alert-success"><div class="alert-title">Not Yet Time to Screen</div><p>You are younger than the recommended starting age for your risk category. Continue healthy habits and discuss with your doctor when to begin baseline PSA testing.</p></div>';
+  var startAgeNum = parseInt(startAge, 10);
+  if (isOver75) {
+    html += '<div class="alert alert-warning"><div class="alert-title">Screening Is Not Recommended at Age 75 and Older</div><p>At age ' + age + ', the American Cancer Society does not recommend routine PSA screening. Screening is also not recommended at any age with a life expectancy of less than 10 years.</p><p>Some healthy men aged 75–79 with a rising PSA between 3.0 and 6.5 ng/mL may choose to continue screening after talking with their doctor. Screening should not continue past age 80.</p></div>';
   } else if (isOlder) {
-    html += '<div class="alert alert-warning"><div class="alert-title">Screening at Age 70 and Older Is an Individual Decision</div><p>At age ' + age + ', you are past the age range (up to 69) for routine PSA screening. Screening at 70 and older depends on your overall health, a life expectancy of more than 10 years, and your earlier PSA results.' + (riskTier !== 'standard' ? ' Your risk factors are part of that decision.' : '') + '</p><p>Men aged 60 or older with a PSA below 1.0 ng/mL have a very low risk of metastatic or fatal prostate cancer and may not benefit from more testing.</p></div>';
+    html += '<div class="alert alert-warning"><div class="alert-title">Screening at Ages 70–74 Is an Individual Decision</div><p>At age ' + age + ', you are past the age range (up to 69) for routine PSA screening. Screening at ages 70–74 depends on your overall health, a life expectancy of more than 10 years, your values and preferences, and your earlier PSA results.' + (riskTier !== 'standard' ? ' Your risk factors are part of that decision.' : '') + '</p><p>If you choose to screen, testing every 2 years is recommended through age 74. Screening may stop after any PSA below 3.0 ng/mL.</p></div>';
+  } else if (hasMutation) {
+    html += '<div class="alert alert-info"><div class="alert-title">Ask Your Doctor When to Start</div><p>Men with an inherited genetic condition linked to prostate cancer should discuss with their doctor when to start screening and how often to be tested, and should consider genetic counseling.</p></div>';
+  } else if (age < startAgeNum) {
+    html += '<div class="alert alert-success"><div class="alert-title">Not Yet Time to Screen</div><p>You are younger than the recommended starting age for your risk category. Continue healthy habits and discuss with your doctor when to begin PSA testing.</p></div>';
   } else {
-    html += '<div class="alert alert-info"><div class="alert-title">What to Do Next</div><p>Based on your age (' + age + ') and risk category, you are in the recommended screening window. Ask your doctor about scheduling a PSA blood test. Complete the PSA Self-Assessment Quiz below to further reflect on whether screening aligns with your personal values.</p></div>';
+    html += '<div class="alert alert-info"><div class="alert-title">What to Do Next</div><p>Based on your age (' + age + ') and risk category, you are in the recommended screening window. Ask your doctor about scheduling a PSA blood test. Complete the PSA Self-Assessment Quiz below to further reflect on whether screening aligns with your personal values.</p><p>Screening is not recommended at any age with a life expectancy of less than 10 years.</p></div>';
   }
 
   html += '<div class="card" style="border-left:3px solid var(--accent);"><div style="font-size:0.875rem;font-weight:700;margin-bottom:0.5rem;">Questions to Bring to Your Doctor</div>';
@@ -452,7 +470,7 @@ function runStratification() {
     html += '<li style="margin-bottom:0.3rem;">"Given my age and overall health, does PSA screening still make sense for me?"</li>';
     html += '<li style="margin-bottom:0.3rem;">"What do my earlier PSA results tell you about my risk?"</li>';
     if (riskTier !== 'standard') html += '<li style="margin-bottom:0.3rem;">"How do my risk factors change that decision?"</li>';
-  } else if (riskTier === 'high' || riskTier === 'intermediate') {
+  } else if (riskTier === 'high') {
     html += '<li style="margin-bottom:0.3rem;">"Given my risk factors, when should I start screening and how often?"</li>';
     html += '<li style="margin-bottom:0.3rem;">"Should I consider genetic counseling given my family history?"</li>';
   } else {
