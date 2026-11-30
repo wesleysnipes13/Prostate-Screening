@@ -386,7 +386,7 @@
     <a href="index.html">Home</a> &bull; <a href="screening.html">Who Should Be Screened</a> &bull;
     <a href="results.html">PSA Results</a> &bull; <a href="education.html">Education</a> &bull; <a href="data.html">Data &amp; References</a>
   </p>
-  <p style="margin-top:0.75rem;font-size:0.75rem;">Recommendations reflect the American Cancer Society 2026 guideline for the early detection of prostate cancer.</p>
+  <p style="margin-top:0.75rem;font-size:0.75rem;">Recommendations reflect the <a href="https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/acs-recommendations.html" target="_blank" rel="noopener noreferrer">American Cancer Society 2026 guideline</a> for the early detection of prostate cancer.</p>
 </footer>
 
 <script src="js/nav.js"></script>
@@ -615,6 +615,13 @@ function buildResultsDetail(score, level, color, highRisk, threshold, ageGroup, 
     }
   }
 
+  // Younger than the ACS start age
+  var acsStart = d.isHighRisk ? 45 : 50;
+  if (d.age < acsStart && !d.hasMut) {
+    html += '<div class="alert alert-info"><div class="alert-title">Younger Than the Recommended Start Age</div>';
+    html += '<p>The American Cancer Society recommends starting PSA screening at age ' + acsStart + ' for men in your risk category. Discuss this result and when to start regular screening with your physician.</p></div>';
+  }
+
   // Prior negative biopsy — screening should continue
   if (d.biopsy === 'negative') {
     html += '<div class="alert alert-info"><div class="alert-title">Prior Negative Biopsy — Continue Routine Screening</div>';
@@ -704,6 +711,7 @@ function buildResultsDetail(score, level, color, highRisk, threshold, ageGroup, 
   html += '<div class="card" style="border-left:4px solid var(--primary);margin-bottom:1.25rem;">';
   html += '<h4 style="margin-bottom:0.75rem;">What This Means</h4>';
   html += '<p>' + sdmMessages[level] + '</p>';
+  html += '<p style="font-size:0.8rem;color:var(--text-light);">Source: <a href=\"https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/acs-recommendations.html\" target=\"_blank\" rel=\"noopener noreferrer\">American Cancer Society screening recommendations</a></p>';
 
   // Conversation starters
   html += '<h4 style="margin:1rem 0 0.5rem;">Questions to Bring to Your Doctor</h4>';
@@ -889,6 +897,7 @@ function downloadPhysicianBrief() {
   }
   points.push('External risk calculators: PCPTRC 2.0 (riskcalc.org/PCPTRC) | ERSPC Risk Calculator 4 (prostatecancer-riskcalculator.com). ACS 2026 considers these less useful than MRI or validated biomarkers.');
   points.forEach(function(pt) { line('- ' + pt, { indent: 3 }); });
+  line('Guideline: American Cancer Society 2026 (CA Cancer J Clin. 2026;e70112). Summary: https://www.cancer.org/cancer/types/prostate-cancer/detection-diagnosis-staging/acs-recommendations.html', { color: [90,90,90] });
 
   // Footer on every page
   var pages = doc.getNumberOfPages();
