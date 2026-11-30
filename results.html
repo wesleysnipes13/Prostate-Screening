@@ -695,7 +695,7 @@ function buildResultsDetail(score, level, color, highRisk, threshold, ageGroup, 
     html += '<h4 style="margin-bottom:0.75rem;">PSA Velocity (Contextual Information Only)</h4>';
     html += '<div style="display:flex;align-items:center;gap:1rem;flex-wrap:wrap;">';
     html += '<div style="font-size:2rem;font-weight:800;color:var(--primary);">' + (psav >= 0 ? '+' : '') + psav.toFixed(2) + '<span style="font-size:1rem;color:var(--text-light);"> ng/mL/yr</span></div>';
-    html += '<span class="risk-chip ' + (Math.abs(psav) >= 0.27 ? 'yellow' : 'green') + '">' + (Math.abs(psav) >= 0.27 ? 'Notable velocity — share with doctor' : 'Stable') + '</span>';
+    html += '<span class="risk-chip ' + (psav >= 0.27 ? 'yellow' : 'green') + '">' + (psav >= 0.27 ? 'Notable velocity — share with doctor' : psav <= -0.27 ? 'Decreasing' : 'Stable') + '</span>';
     html += '</div>';
     html += '<div class="alert alert-info mt-2" style="margin-bottom:0;"><p><strong>Important:</strong> PSA velocity should <em>not</em> be used as a standalone trigger for biopsy or further workup. It is provided here as contextual information for your physician only.</p></div>';
     html += '</div>';
